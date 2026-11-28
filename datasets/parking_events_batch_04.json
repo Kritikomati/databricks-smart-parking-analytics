@@ -1,0 +1,34 @@
+[
+  {
+    "event_id": "E1009",
+    "occupancy_status": "occupied",
+    "parking_lot_id": "PL001",
+    "sensor_id": "SEN109",
+    "slot_id": "S109",
+    "timestamp": "2026-02-16T09:08:00"
+  },
+  {
+    "event_id": "E1010",
+    "occupancy_status": "available",
+    "parking_lot_id": "PL002",
+    "sensor_id": "SEN110",
+    "slot_id": "S110",
+    "timestamp": "2026-02-16T09:09:00"
+  },
+  {
+    "event_id": "E1011",
+    "occupancy_status": "occupied",
+    "parking_lot_id": "PL003",
+    "sensor_id": "SEN111",
+    "slot_id": "S111",
+    "timestamp": "2026-02-16T09:10:00"
+  },
+  {
+    "event_id": "E1012",
+    "occupancy_status": "occupied",
+    "parking_lot_id": "PL004",
+    "sensor_id": "SEN112",
+    "slot_id": "S112",
+    "timestamp": "2026-02-16T09:11:00"
+  }
+]

@@ -1,0 +1,9 @@
+parking_lot_id,location,city,capacity,parking_type
+PL001,Tech Park 1,Toronto,80,office
+PL002,Tech Park 2,Brampton,100,office
+PL003,Airport Terminal 3,Mississauga,250,airport
+PL004,Downtown Plaza 4,Hamilton,80,mall
+PL005,Metro Station 5,Waterloo,80,transit
+PL006,Downtown Plaza 6,Toronto,100,mall
+PL007,Airport Terminal 7,Hamilton,200,airport
+PL008,Downtown Plaza 8,Hamilton,100,mall
